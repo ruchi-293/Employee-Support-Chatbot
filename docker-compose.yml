@@ -1,0 +1,15 @@
+# MySQL for local development:  docker compose up -d
+services:
+  mysql:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root_pw
+      MYSQL_DATABASE: employee_chatbot
+      MYSQL_USER: chatbot
+      MYSQL_PASSWORD: chatbot_pw
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    ports: ["3306:3306"]
+    volumes: [mysql_data:/var/lib/mysql]
+volumes:
+  mysql_data:

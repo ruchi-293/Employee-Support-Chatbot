@@ -1,0 +1,19 @@
+ACME GLOBAL - IT SUPPORT GUIDE
+
+## Password and account access
+Reset your password yourself at the Self-Service Password portal (password.acmecorp.com) using your registered mobile number and multi-factor authentication. Passwords expire every 90 days and must be at least 12 characters. After 5 failed login attempts your account is locked for 30 minutes; if you cannot wait, raise a P2 ticket with the IT Helpdesk.
+
+## Multi-factor authentication
+MFA is mandatory for email, VPN and all internal applications. Install the Authenticator app and register your device from the Security Settings page. If you lose your phone, contact the IT Helpdesk immediately.
+
+## Wi-Fi
+Employees connect to the Acme-Corp network using their company username and password. Visitors use Acme-Guest, which provides internet access only. If Wi-Fi drops, forget the network, reconnect, and restart your laptop before raising a ticket.
+
+## Email and software
+If email stops syncing, check that your password has not expired and remove and re-add the account. To install software, open Software Center on your laptop and install approved applications. For software that is not listed, submit a Software Access Request in the IT Service Portal; your manager must approve it. Local administrator rights are not granted.
+
+## Laptop problems
+Restart the laptop, install pending updates, and close unused applications. For hardware faults such as a flickering screen, a failing battery or a broken keyboard, raise a ticket and bring the laptop to the IT Desk on the ground floor.
+
+## Creating an IT support ticket
+Open the IT Service Portal, choose New Ticket, select the category, describe the issue and attach a screenshot. You can also email it-helpdesk@acmecorp.com or call extension 4357. Priorities: P1 business-critical (response in 30 minutes), P2 high (4 hours), P3 normal (1 business day), P4 request (3 business days).

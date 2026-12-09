@@ -1,0 +1,24 @@
+.env
+__pycache__/
+node_modules/
+venv/
+.venv/
+dist/
+backend/storage/*
+!backend/storage/.gitkeep
+*.db
+
+
+*.log
+
+# Credentials
+credentials.json
+service-account.json
+*.pem
+*.key
+
+# Database backups
+*.sql
+
+# Build files
+build/
